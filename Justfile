@@ -18,7 +18,7 @@ build: generate
 # Package and install the theme in VS Code
 install: build
     code --install-extension themes/vscode/dist/darker-modern.vsix --force
-    @printf 'installed  darker-modern-theme  VS Code  %s  %s\n' "$(du -k themes/vscode/dist/darker-modern.vsix | cut -f1 | LC_ALL=C numfmt --from-unit=1024 --to=iec-i --suffix=B --format=%.1f)" "$(node -p 'require("./themes/vscode/package.json").version')"
+    @printf '\ninstalled  darker-modern-theme  VS Code  %s  %s\n' "$(du -k themes/vscode/dist/darker-modern.vsix | cut -f1 | LC_ALL=C numfmt --from-unit=1024 --to=iec-i --suffix=B --format=%.1f)" "$(node -p 'require("./themes/vscode/package.json").version')"
 
 # Check generated files without changing them
 generated-check:
